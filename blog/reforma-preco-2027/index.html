@@ -116,11 +116,53 @@ footer small{display:block;margin-top:8px;font-size:12px;opacity:.6}
       <b>Split payment: o imposto vai parar de passar pelo seu caixa →</b>
     </a>
 
-    <div class="cta">
-      <h3>Quer recalcular o seu preço no modelo novo?</h3>
-      <p>Posso analisar como a reforma afeta o seu preço e o seu regime, e o que ajustar antes da virada.</p>
-      <a href="/#contato" class="btn btn-gold">Falar comigo</a>
+    <style>
+    .artcta{background:var(--soft);border:1px solid var(--line);border-radius:18px;padding:30px;margin:34px 0 10px}
+    .artcta .ey2{font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--gold-d)}
+    .artcta h3{font-size:22px;color:var(--navy);font-weight:700;margin:6px 0}
+    .artcta .sub{color:var(--mut);font-size:15px;margin-bottom:18px}
+    .artcta-btns{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+    .artcta-btns a{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;padding:11px 18px;border-radius:26px;border:1px solid var(--line);background:#fff;color:var(--navy)}
+    .artcta-btns a:hover{border-color:var(--navy)}
+    .artform{display:grid;gap:12px;max-width:560px}
+    .artform .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .artform input,.artform textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font-family:inherit;font-size:14.5px;background:#fff;color:var(--ink)}
+    .artform input:focus,.artform textarea:focus{outline:none;border-color:var(--gold)}
+    .artform label{font-size:12.5px;color:var(--mut);display:flex;gap:8px;align-items:flex-start}
+    .artform .okmsg{color:#1f8a4c;font-weight:600}
+    .artform button{background:var(--gold);color:#fff;border:none;cursor:pointer;font-weight:600;font-size:15px;padding:13px 24px;border-radius:30px;font-family:inherit}
+    .artform button:hover{background:var(--gold-d)}
+    @media(max-width:560px){.artform .row2{grid-template-columns:1fr}}
+    </style>
+    <div class="artcta">
+      <span class="ey2">Fala comigo</span>
+      <h3>Ficou com dúvida sobre o seu caso?</h3>
+      <p class="sub">Deixe seus dados que eu entro em contato. Sem compromisso.</p>
+      <div class="artcta-btns">
+        <a href="https://wa.me/5583981697238" target="_blank" rel="noopener">WhatsApp (83) 98169-7238</a>
+        <a href="mailto:rasek@rasekoliveira.com.br">rasek@rasekoliveira.com.br</a>
+      </div>
+      <form class="artform" id="artcontact">
+        <div class="row2">
+          <input name="Nome" placeholder="Seu nome" required>
+          <input name="WhatsApp" placeholder="WhatsApp" required>
+        </div>
+        <input name="E-mail" type="email" placeholder="E-mail (opcional)">
+        <textarea name="Mensagem" rows="3" placeholder="Qual é a sua dúvida?"></textarea>
+        <label><input type="checkbox" name="Consentimento" value="Sim" required> Li e concordo com a <a href="/privacidade/" target="_blank" style="color:var(--gold-d)">Política de Privacidade</a> e autorizo o contato.</label>
+        <button type="submit">Enviar</button>
+        <p class="okmsg" id="artcontactok" hidden>✓ Mensagem enviada! Retorno em breve.</p>
+      </form>
     </div>
+    <script>
+    (function(){var f=document.getElementById('artcontact');if(!f)return;
+    f.addEventListener('submit',function(e){e.preventDefault();
+    var d={};new FormData(f).forEach(function(v,k){d[k]=v;});
+    d['Origem']='Artigo: '+document.title;d['Data do aceite']=new Date().toLocaleString('pt-BR');
+    d['_subject']='Nova mensagem, Artigo do blog';d['_template']='table';
+    fetch('https://formsubmit.co/ajax/contato@rasekoliveira.com.br',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)}).catch(function(){});
+    f.querySelector('button').style.display='none';document.getElementById('artcontactok').hidden=false;});})();
+    </script>
 
     <p class="disc">Conteúdo educativo, de caráter informativo. Regras da reforma ainda estão sendo regulamentadas e podem mudar; para decisões concretas, avalie o seu caso específico com apoio técnico.</p>
   </div>
