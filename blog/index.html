@@ -165,20 +165,21 @@ footer small{display:block;margin-top:8px;font-size:12px;opacity:.6}
     @media(max-width:620px){.bform .row2{grid-template-columns:1fr}}
     </style>
     <div class="bchat">
-      <span class="ey">Fala comigo</span>
-      <h2>Ficou com dúvida?</h2>
-      <p class="sub">Se algum conteúdo levantou uma dúvida sobre o seu caso, me chama. Respondo direto, sem compromisso.</p>
-      <div class="bchat-btns">
+      <span class="ey">Contatos</span>
+      <div class="bchat-btns" style="margin-top:12px">
         <a href="https://wa.me/5583981697238" target="_blank" rel="noopener">WhatsApp (83) 98169-7238</a>
         <a href="mailto:rasek@rasekoliveira.com.br">rasek@rasekoliveira.com.br</a>
       </div>
+    </div>
+    <div class="bchat" style="margin-top:16px">
+      <p class="sub" style="margin-bottom:14px">Ou deixe seus dados que eu retorno.</p>
       <form class="bform" id="blogcontact">
         <div class="row2">
           <input name="Nome" placeholder="Seu nome" required>
           <input name="WhatsApp" placeholder="WhatsApp" required>
         </div>
         <input name="E-mail" type="email" placeholder="E-mail (opcional)">
-        <textarea name="Mensagem" rows="3" placeholder="Qual é a sua dúvida?"></textarea>
+        <textarea name="Mensagem" rows="3" placeholder="Mensagem"></textarea>
         <label><input type="checkbox" name="Consentimento" value="Sim" required> Li e concordo com a <a href="/privacidade/" target="_blank" style="color:var(--gold-d)">Política de Privacidade</a> e autorizo o contato.</label>
         <button type="submit" class="btn btn-gold" style="justify-content:center">Enviar</button>
         <p class="ok" id="blogcontactok" hidden>✓ Mensagem enviada! Retorno em breve.</p>

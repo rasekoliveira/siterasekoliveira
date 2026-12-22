@@ -150,13 +150,13 @@ footer small{display:block;margin-top:8px;font-size:12px;opacity:.6}
     </a>
 
     <style>
-    .artcta{background:var(--soft);border:1px solid var(--line);border-radius:18px;padding:30px;margin:34px 0 10px}
-    .artcta .ey2{font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--gold-d)}
-    .artcta h3{font-size:22px;color:var(--navy);font-weight:700;margin:6px 0}
-    .artcta .sub{color:var(--mut);font-size:15px;margin-bottom:18px}
-    .artcta-btns{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+    .artcta{background:var(--soft);border:1px solid var(--line);border-radius:18px;padding:24px 30px;margin:34px 0 14px}
+    .artcta .ey2{font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--gold-d);display:block;margin-bottom:12px}
+    .artcta-btns{display:flex;flex-wrap:wrap;gap:10px}
     .artcta-btns a{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;padding:11px 18px;border-radius:26px;border:1px solid var(--line);background:#fff;color:var(--navy)}
     .artcta-btns a:hover{border-color:var(--navy)}
+    .artform-box{background:var(--soft);border:1px solid var(--line);border-radius:18px;padding:24px 30px;margin:0 0 10px}
+    .artform-lead{font-size:14px;color:var(--mut);margin-bottom:14px}
     .artform{display:grid;gap:12px;max-width:560px}
     .artform .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
     .artform input,.artform textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font-family:inherit;font-size:14.5px;background:#fff;color:var(--ink)}
@@ -168,20 +168,21 @@ footer small{display:block;margin-top:8px;font-size:12px;opacity:.6}
     @media(max-width:560px){.artform .row2{grid-template-columns:1fr}}
     </style>
     <div class="artcta">
-      <span class="ey2">Fala comigo</span>
-      <h3>Ficou com dúvida sobre o seu caso?</h3>
-      <p class="sub">Deixe seus dados que eu entro em contato. Sem compromisso.</p>
+      <span class="ey2">Contatos</span>
       <div class="artcta-btns">
         <a href="https://wa.me/5583981697238" target="_blank" rel="noopener">WhatsApp (83) 98169-7238</a>
         <a href="mailto:rasek@rasekoliveira.com.br">rasek@rasekoliveira.com.br</a>
       </div>
+    </div>
+    <div class="artform-box">
+      <p class="artform-lead">Ou deixe seus dados que eu retorno.</p>
       <form class="artform" id="artcontact">
         <div class="row2">
           <input name="Nome" placeholder="Seu nome" required>
           <input name="WhatsApp" placeholder="WhatsApp" required>
         </div>
         <input name="E-mail" type="email" placeholder="E-mail (opcional)">
-        <textarea name="Mensagem" rows="3" placeholder="Qual é a sua dúvida?"></textarea>
+        <textarea name="Mensagem" rows="3" placeholder="Mensagem"></textarea>
         <label><input type="checkbox" name="Consentimento" value="Sim" required> Li e concordo com a <a href="/privacidade/" target="_blank" style="color:var(--gold-d)">Política de Privacidade</a> e autorizo o contato.</label>
         <button type="submit">Enviar</button>
         <p class="okmsg" id="artcontactok" hidden>✓ Mensagem enviada! Retorno em breve.</p>
