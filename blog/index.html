@@ -15,12 +15,13 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#15426B;--navy-d:#0f3254;--gold:#c0a063;--gold-d:#a8884b;--ink:#1f2a37;--mut:#5d6f80;--bg:#ffffff;--soft:#f6f8fb;--line:#e4e9ef}
+:root{--navy:#045259;--navy-d:#022F36;--gold:#F4B93C;--gold-d:#D89E1F;--ink:#0B2B30;--mut:#48666A;--bg:#ffffff;--soft:#F1F7F7;--line:#D0E1E2}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:'Poppins',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:'Poppins',system-ui,sans-serif}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
 .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
 .ey{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--gold-d)}
@@ -42,8 +43,8 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);bac
 .filters button.active,.filters button:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
 .posts{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;padding-bottom:10px}
 .post{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.25s}
-.post:hover{box-shadow:0 18px 44px rgba(15,50,84,.12);transform:translateY(-4px)}
-.post .ph{min-height:120px;background:linear-gradient(135deg,#1a4e7e,#0f3254);display:flex;align-items:flex-end;flex-wrap:wrap;gap:6px;padding:14px 16px}
+.post:hover{box-shadow:0 18px 44px rgba(2,47,54,.12);transform:translateY(-4px)}
+.post .ph{min-height:120px;background:linear-gradient(135deg,#0A6E77,#022F36);display:flex;align-items:flex-end;flex-wrap:wrap;gap:6px;padding:14px 16px}
 .post .ph span{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);background:rgba(0,0,0,.18);padding:4px 10px;border-radius:14px}
 .post .pb{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1}
 .post .dt{font-size:12px;color:var(--mut);margin-bottom:8px}
@@ -62,12 +63,19 @@ section{padding:60px 0}
 .news input:focus{outline:none;border-color:var(--gold)}
 .news label{display:flex;gap:8px;align-items:flex-start;font-size:12px;color:rgba(255,255,255,.72);text-align:left;cursor:pointer;line-height:1.45}
 .news label input{width:16px;height:16px;margin-top:2px;flex-shrink:0}
-.news a{color:#e9cf9a}
+.news a{color:#FBE3A6}
 .news .ok{color:#8fe3a6;font-weight:600}
-footer{background:var(--navy-d);color:rgba(255,255,255,.72);padding:36px 0;text-align:center;margin-top:10px}
-footer img{height:34px;margin:0 auto 12px;opacity:.95}
-footer a{color:#fff}
-footer small{display:block;margin-top:8px;font-size:12px;opacity:.6}
+footer{background:var(--navy-d);color:rgba(255,255,255,.75);padding:52px 0 26px;margin-top:10px}
+footer .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1.2fr;gap:36px;align-items:start;max-width:1120px;margin:0 auto;padding:0 24px}
+footer .fgrid img{height:34px;width:auto;margin:0 0 14px;opacity:.97}
+footer .fslogan{font-size:13.5px;line-height:1.6;color:rgba(255,255,255,.7);max-width:300px}
+footer .fig{color:#fff;font-weight:600;margin-top:12px;font-size:14px}
+footer h4{color:#fff;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px;font-weight:700}
+footer .fcol a{display:block;color:rgba(255,255,255,.78);font-size:14px;margin-bottom:10px;font-weight:500}
+footer .fcol a:hover{color:#F4B93C}
+footer .fbar{border-top:1px solid rgba(255,255,255,.12);margin:36px auto 0;padding:20px 24px 0;font-size:11.5px;color:rgba(255,255,255,.6);line-height:1.6;text-align:center;max-width:1120px}
+footer .fbar a{color:rgba(255,255,255,.72)}
+@media(max-width:760px){footer .fgrid{grid-template-columns:1fr;gap:28px;text-align:center}footer .fgrid img,footer .fslogan{margin-left:auto;margin-right:auto}}
 @media(max-width:820px){.posts{grid-template-columns:1fr}.hero h1{font-size:30px}.news{padding:30px 22px}}
 </style>
 </head>
@@ -102,7 +110,7 @@ footer small{display:block;margin-top:8px;font-size:12px;opacity:.6}
       <a class="post" href="cnpj-tecnico-pessoa-fisica/" data-tema="Reforma Tributária">
         <div class="ph"><span>Reforma Tributária</span></div>
         <div class="pb">
-          <div class="dt">22 de dezembro de 2026</div>
+          <div class="dt">22 de dezembro de 2026 · 6 min · por Rasek Oliveira</div>
           <h3>CNPJ técnico: quem precisa, como funciona e onde você se encaixa em 2027</h3>
           <p>A inscrição que a pessoa física contribuinte de IBS e CBS vai precisar para emitir nota em 2027, sem abrir empresa. Regras, datas e os três caminhos.</p>
           <span class="go">Ler artigo →</span>
@@ -112,7 +120,7 @@ footer small{display:block;margin-top:8px;font-size:12px;opacity:.6}
       <a class="post" href="reforma-preco-2027/" data-tema="Reforma Tributária,Controladoria">
         <div class="ph"><span>Reforma Tributária</span><span>Controladoria e Finanças</span></div>
         <div class="pb">
-          <div class="dt">16 de dezembro de 2026</div>
+          <div class="dt">16 de dezembro de 2026 · 5 min · por Rasek Oliveira</div>
           <h3>Reforma Tributária 2027: por que o seu preço vai mudar</h3>
           <p>O começo da transição chega em 2027. Entenda, sem juridiquês, o que são o CBS e o IBS, o fim do PIS/Cofins e por que a sua formação de preço precisa ser recalculada.</p>
           <span class="go">Ler artigo →</span>
@@ -122,7 +130,7 @@ footer small{display:block;margin-top:8px;font-size:12px;opacity:.6}
       <a class="post" href="split-payment-2027/" data-tema="Reforma Tributária">
         <div class="ph"><span>Reforma Tributária</span></div>
         <div class="pb">
-          <div class="dt">16 de dezembro de 2026</div>
+          <div class="dt">16 de dezembro de 2026 · 5 min · por Rasek Oliveira</div>
           <h3>Split payment: o imposto vai parar de passar pelo seu caixa</h3>
           <p>A parte do imposto deixa de cair no seu caixa e vai direto para o fisco na hora do pagamento. Entenda o que muda no seu fluxo de caixa e no capital de giro.</p>
           <span class="go">Ler artigo →</span>
@@ -190,11 +198,30 @@ footer small{display:block;margin-top:8px;font-size:12px;opacity:.6}
 </section>
 
 <footer>
-  <div class="wrap">
-    <img src="../assets/logo_white.png" alt="Rasek Oliveira">
-    <div><a href="/">Início</a> · <a href="/perito/">Perícia</a> · <a href="/#contato">Contato</a></div>
-    <small>Rasek Oliveira · CRC-PB 014062/O-3 · <a href="/privacidade/" style="opacity:.9">Política de Privacidade</a></small>
+  <div class="fgrid">
+    <div>
+      <img src="../assets/logo_white.png" alt="Rasek Oliveira">
+      <p class="fslogan">Perícia contábil judicial e extrajudicial e assistente técnico. Números com clareza para decisões seguras na Justiça.</p>
+      <div class="fig">@rasekoliveira</div>
+    </div>
+    <div class="fcol">
+      <h4>Navegação</h4>
+      <a href="/">Início</a>
+      <a href="/perito/">Perícia</a>
+      <a href="/blog/">Blog</a>
+      <a href="/#contato">Contato</a>
+      <a href="/privacidade/">Política de Privacidade</a>
+    </div>
+    <div class="fcol">
+      <h4>Contato</h4>
+      <a href="https://wa.me/5583981697238" target="_blank" rel="noopener">WhatsApp (83) 98169-7238</a>
+      <a href="mailto:rasek@rasekoliveira.com.br">rasek@rasekoliveira.com.br</a>
+      <a href="https://instagram.com/rasekoliveira" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://youtube.com/@rasekoliveira" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.linkedin.com/in/rasekrodrigues/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
   </div>
+  <div class="fbar">Rasek Rodrigues de Oliveira · Contador e Perito Judicial e Extrajudicial · CRC-PB 014062/O-3 · Atuação em todo o Brasil<br>© 2026 Rasek Oliveira · Os dados enviados nos formulários são usados apenas para retorno do seu contato. Consulte a <a href="/privacidade/">Política de Privacidade</a>.</div>
 </footer>
 
 <script>

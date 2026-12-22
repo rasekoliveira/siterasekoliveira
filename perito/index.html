@@ -16,15 +16,17 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --navy:#15426B; --navy-d:#0e2e4d; --ink:#17212c; --muted:#5d6f80;
-    --line:#e4e9ef; --card:#f5f7f9; --gold:#c0a063; --bg:#ffffff;
+    --navy:#045259; --navy-d:#022F36; --ink:#0B2B30; --muted:#48666A;
+    --line:#D0E1E2; --card:#F1F7F7; --gold:#F4B93C; --bg:#ffffff;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
   body{background:var(--bg);color:var(--ink);line-height:1.6;
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,h4{font-family:'Poppins',system-ui,sans-serif}
   .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
   a{color:inherit;text-decoration:none}
   .eyebrow{color:var(--navy);font-weight:700;font-size:12px;letter-spacing:2.5px;text-transform:uppercase}
@@ -53,7 +55,7 @@
 
   /* HERO */
   .hero{position:relative;text-align:center;padding:84px 0 70px;
-    background:radial-gradient(circle at 50% 0%, #eef3f8 0%, #ffffff 60%)}
+    background:radial-gradient(circle at 50% 0%, #F1F7F7 0%, #ffffff 60%)}
   .hero h1{font-size:46px;line-height:1.12;margin:16px auto 18px;max-width:760px;letter-spacing:-.6px}
   .hero p.lead{font-size:18px;color:var(--muted);margin:0 auto 30px;max-width:560px}
   .hero .actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
@@ -74,7 +76,7 @@
   /* PERFIL (currículo com foto) */
   .perfil{display:grid;grid-template-columns:320px 1fr;gap:44px;align-items:center}
   .perfil .ph{position:relative}
-  .perfil .ph img{width:100%;border-radius:18px;display:block;box-shadow:0 20px 50px rgba(21,66,107,.16)}
+  .perfil .ph img{width:100%;border-radius:18px;display:block;box-shadow:0 20px 50px rgba(4,82,89,.16)}
   .perfil .ph .artbox{background:transparent;aspect-ratio:1/1.05;overflow:visible}
   .perfil .ph .artbox svg{width:100%;height:100%;display:block;overflow:visible}
   .perfil h2{margin-top:6px}
@@ -84,7 +86,7 @@
 
   .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
   .cardx{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 24px;transition:.2s}
-  .cardx:hover{box-shadow:0 14px 40px rgba(21,66,107,.1);transform:translateY(-3px)}
+  .cardx:hover{box-shadow:0 14px 40px rgba(4,82,89,.1);transform:translateY(-3px)}
   .cardx .ic{width:46px;height:46px;border-radius:12px;background:var(--navy);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
   .cardx h3{font-size:19px;margin-bottom:8px;color:var(--navy)}
   .cardx p{font-size:14.5px;color:var(--muted)}
@@ -92,7 +94,7 @@
 
   .frentes{display:grid;grid-template-columns:1fr 1fr;gap:14px 36px;margin-top:10px}
   .frentes li{list-style:none;padding-left:28px;position:relative;font-size:15.5px;color:var(--ink);margin:8px 0}
-  .frentes li:before{content:"";position:absolute;left:0;top:9px;width:14px;height:14px;border-radius:50%;background:var(--navy);box-shadow:0 0 0 4px rgba(21,66,107,.12)}
+  .frentes li:before{content:"";position:absolute;left:0;top:9px;width:14px;height:14px;border-radius:50%;background:var(--navy);box-shadow:0 0 0 4px rgba(4,82,89,.12)}
   @media(max-width:820px){.frentes{grid-template-columns:1fr}}
 
   .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:10px}
@@ -113,49 +115,49 @@
   .pre{background:var(--navy);color:#fff;border-radius:22px;padding:46px 40px;text-align:center}
   .pre .snum{color:var(--gold)}
   .pre h2{color:#fff}
-  .pre p{color:#c7d6e5;max-width:560px;margin:10px auto 26px}
+  .pre p{color:#C7DEDF;max-width:560px;margin:10px auto 26px}
   .pre .btn-w{background:#25D366;color:#fff}
   .pre-form{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:620px;margin:24px auto 0;text-align:left}
   .pre-form .full{grid-column:1 / -1}
-  .pre-form label{display:block;font-size:12px;color:#c7d6e5;margin-bottom:5px;font-weight:600}
-  .pre-form select,.pre-form input,.pre-form textarea{width:100%;padding:11px 12px;border-radius:9px;border:1px solid #2c5075;background:#fff;color:var(--ink);font-size:14px;font-family:inherit}
+  .pre-form label{display:block;font-size:12px;color:#C7DEDF;margin-bottom:5px;font-weight:600}
+  .pre-form select,.pre-form input,.pre-form textarea{width:100%;padding:11px 12px;border-radius:9px;border:1px solid #0A6E77;background:#fff;color:var(--ink);font-size:14px;font-family:inherit}
   .pre-form textarea{resize:vertical}
   .pre-form button{margin-top:4px;border:none;cursor:pointer}
-  .pre .or{margin-top:16px;font-size:13px;color:#c7d6e5}
+  .pre .or{margin-top:16px;font-size:13px;color:#C7DEDF}
   .pre .or a{color:#fff;text-decoration:underline}
   @media(max-width:820px){.pre{padding:36px 20px}.pre-form{grid-template-columns:1fr}}
   /* WIZARD PRÉ-ANÁLISE */
   .wizard{max-width:600px;margin:26px auto 0;text-align:left}
   .wsteps{display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:24px;flex-wrap:wrap}
-  .wsteps .ws{font-size:12px;color:#8fa9c2;font-weight:600}
+  .wsteps .ws{font-size:12px;color:#8FB9BC;font-weight:600}
   .wsteps .ws.active{color:#fff}
-  .wsteps .wsep{width:16px;height:2px;background:#2c5075}
+  .wsteps .wsep{width:16px;height:2px;background:#0A6E77}
   .wstep h3{color:#fff;font-size:20px;margin-bottom:16px;text-align:center}
   .vset{max-width:620px;margin:0 auto;text-align:left}
   .vset[hidden]{display:none}
   .vset .fg{margin-bottom:13px}
   .vset .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  .vset label{display:block;font-size:12px;color:#c7d6e5;margin-bottom:5px;font-weight:600}
-  .vset input,.vset select{width:100%;padding:11px 12px;border-radius:9px;border:1px solid #2c5075;background:#fff;color:var(--ink);font-size:14px;font-family:inherit}
+  .vset label{display:block;font-size:12px;color:#C7DEDF;margin-bottom:5px;font-weight:600}
+  .vset input,.vset select{width:100%;padding:11px 12px;border-radius:9px;border:1px solid #0A6E77;background:#fff;color:var(--ink);font-size:14px;font-family:inherit}
   .subq[hidden]{display:none}
-  .vhint{max-width:620px;margin:0 auto 14px;font-size:13px;color:#8fa9c2;text-align:left}
-  .wcheck{display:flex;gap:9px;align-items:flex-start;max-width:620px;margin:14px auto 0;text-align:left;font-size:12.5px;color:#dbe6f1;line-height:1.45;cursor:pointer}
+  .vhint{max-width:620px;margin:0 auto 14px;font-size:13px;color:#8FB9BC;text-align:left}
+  .wcheck{display:flex;gap:9px;align-items:flex-start;max-width:620px;margin:14px auto 0;text-align:left;font-size:12.5px;color:#E3F1F2;line-height:1.45;cursor:pointer}
   .wcheck input{width:16px;height:16px;margin-top:2px;flex-shrink:0}
-  .wcheck a{color:#f0d9a8}
+  .wcheck a{color:#FBE3A6}
   .howto{max-width:600px;margin:0 auto 22px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px 20px;text-align:left}
   .howto b{color:#fff;font-size:13px;display:block;margin-bottom:8px;letter-spacing:.02em}
-  .howto ol{margin:0;padding-left:18px;color:#c7d6e5;font-size:13.5px}
+  .howto ol{margin:0;padding-left:18px;color:#C7DEDF;font-size:13.5px}
   .howto li{margin-bottom:4px}
   @media(max-width:560px){.vset .two{grid-template-columns:1fr}}
   .opts{display:grid;gap:12px}
-  .opt{text-align:left;background:#fff;border:1px solid #2c5075;border-radius:12px;padding:16px 18px;cursor:pointer;transition:.15s;width:100%}
+  .opt{text-align:left;background:#fff;border:1px solid #0A6E77;border-radius:12px;padding:16px 18px;cursor:pointer;transition:.15s;width:100%}
   .opt:hover{border-color:var(--gold);box-shadow:0 8px 20px rgba(0,0,0,.18);transform:translateY(-2px)}
   .opt b{display:block;color:var(--navy);font-size:16px}
   .opt span{display:block;color:var(--muted);font-size:13px;margin-top:3px}
-  .back{background:none;border:none;color:#c7d6e5;font-size:13px;cursor:pointer;margin-bottom:12px;padding:0}
+  .back{background:none;border:none;color:#C7DEDF;font-size:13px;cursor:pointer;margin-bottom:12px;padding:0}
   .wresult{text-align:center}
   .wresult .check{width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;font-size:30px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
-  .wresult p{color:#c7d6e5}
+  .wresult p{color:#C7DEDF}
   .wnext{font-size:13px;margin-top:12px}
   .wnext a{color:#fff;text-decoration:underline}
 
@@ -173,17 +175,23 @@
 
   /* CONTATO */
   .contact{background:var(--navy);color:#fff}
-  .contact h2{color:#fff}.contact .section-lead{color:#c3d3e3}.contact .wrap{text-align:center}
+  .contact h2{color:#fff}.contact .section-lead{color:#C7DEDF}.contact .wrap{text-align:center}
   .cbtns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px}
   .cbtns a{background:#fff;color:var(--navy);border-radius:30px;padding:14px 26px;font-weight:600;font-size:15px}
   .cbtns a.ghost{background:transparent;border:1.5px solid rgba(255,255,255,.5);color:#fff}
 
   /* FOOTER */
-  footer{background:var(--navy-d);color:#cdd9e6;padding:40px 0}
-  footer .wrap{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px}
-  footer img{height:48px}
-  footer .fr{font-size:13px;color:#9db4cc}
-  footer a:hover{color:#fff}
+  footer{background:var(--navy-d);color:rgba(255,255,255,.75);padding:52px 0 26px}
+  footer .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1.2fr;gap:36px;align-items:start;max-width:1120px;margin:0 auto;padding:0 24px}
+  footer .fgrid img{height:34px;width:auto;margin:0 0 14px;opacity:.97}
+  footer .fslogan{font-size:13.5px;line-height:1.6;color:rgba(255,255,255,.7);max-width:300px}
+  footer .fig{color:#fff;font-weight:600;margin-top:12px;font-size:14px}
+  footer h4{color:#fff;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px;font-weight:700}
+  footer .fcol a{display:block;color:rgba(255,255,255,.78);font-size:14px;margin-bottom:10px;font-weight:500}
+  footer .fcol a:hover{color:#F4B93C}
+  footer .fbar{border-top:1px solid rgba(255,255,255,.12);margin:36px auto 0;padding:20px 24px 0;font-size:11.5px;color:rgba(255,255,255,.6);line-height:1.6;text-align:center;max-width:1120px}
+  footer .fbar a{color:rgba(255,255,255,.72)}
+  @media(max-width:760px){footer .fgrid{grid-template-columns:1fr;gap:28px;text-align:center}footer .fgrid img,footer .fslogan{margin-left:auto;margin-right:auto}}
 
   /* WHATSAPP FLUTUANTE */
   .wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.22);transition:.2s}
@@ -196,7 +204,7 @@
   <div class="wrap">
     <div style="display:flex;align-items:center;gap:16px;min-width:0">
       <a href="#topo"><img class="logo" src="assets/logo.png" alt="Rasek Oliveira"></a>
-      <a href="../" style="font-size:13px;font-weight:500;color:#15426B;border:1px solid #e4e9ef;border-radius:20px;padding:7px 14px;white-space:nowrap">← Início</a>
+      <a href="../" style="font-size:13px;font-weight:500;color:#045259;border:1px solid #D0E1E2;border-radius:20px;padding:7px 14px;white-space:nowrap">← Início</a>
     </div>
     <ul id="menu">
       <li><a href="#perfil">Perfil</a></li>
@@ -237,7 +245,7 @@
   <div class="wrap">
     <div class="perfil">
       <div class="ph">
-        <div class="artbox"><svg viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg"><style>.sc{transform-box:view-box;transform-origin:150px 108px;animation:tip 4.5s ease-in-out infinite}@keyframes tip{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}.wa-float{border:3px solid #fff}@media(max-width:600px){.wa-float{width:50px;height:50px;right:14px;bottom:14px}}</style><defs><radialGradient id="pgl" cx="50%" cy="46%" r="60%"><stop offset="0" stop-color="#15426B" stop-opacity=".12"/><stop offset="1" stop-color="#15426B" stop-opacity="0"/></radialGradient></defs><circle cx="150" cy="140" r="175" fill="url(#pgl)"/><g fill="none" stroke="#15426B" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M150 108v126"/><path d="M116 236h68"/></g><g class="sc"><path d="M70 108h160" fill="none" stroke="#15426B" stroke-width="3.4" stroke-linecap="round"/><circle cx="150" cy="104" r="7" fill="#c0a063"/><g fill="none" stroke="#c0a063" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M70 108l-22 44h44z"/><path d="M230 108l-22 44h44z"/></g></g></svg></div>
+        <div class="artbox"><svg viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg"><style>.sc{transform-box:view-box;transform-origin:150px 108px;animation:tip 4.5s ease-in-out infinite}@keyframes tip{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}.wa-float{border:3px solid #fff}@media(max-width:600px){.wa-float{width:50px;height:50px;right:14px;bottom:14px}}</style><defs><radialGradient id="pgl" cx="50%" cy="46%" r="60%"><stop offset="0" stop-color="#045259" stop-opacity=".12"/><stop offset="1" stop-color="#045259" stop-opacity="0"/></radialGradient></defs><circle cx="150" cy="140" r="175" fill="url(#pgl)"/><g fill="none" stroke="#045259" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M150 108v126"/><path d="M116 236h68"/></g><g class="sc"><path d="M70 108h160" fill="none" stroke="#045259" stroke-width="3.4" stroke-linecap="round"/><circle cx="150" cy="104" r="7" fill="#F4B93C"/><g fill="none" stroke="#F4B93C" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M70 108l-22 44h44z"/><path d="M230 108l-22 44h44z"/></g></g></svg></div>
       </div>
       <div>
         <span class="snum">01 / Quem sou</span>
@@ -300,7 +308,7 @@
 <section id="metodo">
   <div class="wrap">
     <span class="snum">04 / Como atuo</span>
-    <h2>Método claro, do caso ao parecer</h2>
+    <h2>Método Rasek Perito: do caso ao parecer</h2>
     <div class="steps">
       <div class="step"><div class="n">01</div><h4>Entendo o caso</h4><p>Documentos, pedidos, pontos controvertidos e prazos: entendo a demanda antes de calcular, seja judicial ou extrajudicial.</p></div>
       <div class="step"><div class="n">02</div><h4>Examino os documentos</h4><p>Registros, extratos, contratos e cálculos, conferidos documento a documento.</p></div>
@@ -331,7 +339,7 @@
       <span class="snum">06 / Pré-análise</span>
       <h2>Um primeiro passo, mais clareza</h2>
       <p>Conte um pouco sobre a sua situação. Eu organizo os pontos de atenção e os documentos para uma conversa técnica, gratuita e sem compromisso.</p>
-      <p style="font-size:13.5px;color:#5d6f80;margin-top:-4px;margin-bottom:18px">✓ Grátis&nbsp;&nbsp;·&nbsp;&nbsp;✓ ~3 minutos&nbsp;&nbsp;·&nbsp;&nbsp;✓ Sem enviar documentos agora&nbsp;&nbsp;·&nbsp;&nbsp;✓ Sigilo.&nbsp;&nbsp; Prefere conversar? <a href="https://wa.me/5583981697238" target="_blank" rel="noopener" style="color:#a8884b;font-weight:600">Chamar no WhatsApp</a></p>
+      <p style="font-size:13.5px;color:#48666A;margin-top:-4px;margin-bottom:18px">✓ Grátis&nbsp;&nbsp;·&nbsp;&nbsp;✓ ~3 minutos&nbsp;&nbsp;·&nbsp;&nbsp;✓ Sem enviar documentos agora&nbsp;&nbsp;·&nbsp;&nbsp;✓ Sigilo.&nbsp;&nbsp; Prefere conversar? <a href="https://wa.me/5583981697238" target="_blank" rel="noopener" style="color:#D89E1F;font-weight:600">Chamar no WhatsApp</a></p>
       <div class="howto">
         <b>COMO FUNCIONA</b>
         <ol>
@@ -379,7 +387,7 @@
 
         <div class="wstep" hidden-step="3" hidden>
           <button type="button" class="back">← Voltar</button>
-          <h3>Sobre o seu caso <span style="font-weight:400;color:#8fa9c2;font-size:14px">(opcional)</span></h3>
+          <h3>Sobre o seu caso <span style="font-weight:400;color:#8FB9BC;font-size:14px">(opcional)</span></h3>
           <p class="vhint">Responda com o que souber, se não tiver certeza, deixe em branco ou marque "Não sei".</p>
 
           <div class="vset" data-area="Contratos bancários" hidden>
@@ -437,7 +445,7 @@
         <div class="wstep" hidden-step="4" hidden>
           <button type="button" class="back">← Voltar</button>
           <h3>Seus dados</h3>
-          <p style="font-size:12.5px;color:#8fa9c2;text-align:center;max-width:560px;margin:-4px auto 18px;line-height:1.5">O resultado é educativo e não substitui análise documental, parecer técnico ou orientação jurídica. <strong style="color:#c7d6e5">Não envie documentos ou informações sensíveis nesta etapa.</strong></p>
+          <p style="font-size:12.5px;color:#8FB9BC;text-align:center;max-width:560px;margin:-4px auto 18px;line-height:1.5">O resultado é educativo e não substitui análise documental, parecer técnico ou orientação jurídica. <strong style="color:#C7DEDF">Não envie documentos ou informações sensíveis nesta etapa.</strong></p>
           <form id="w-contato" class="pre-form">
             <div class="fgroup full"><label>Seu nome</label><input name="Nome" required></div>
             <div class="fgroup full"><label>WhatsApp</label><input name="WhatsApp" required placeholder="(DDD) número"></div>
@@ -446,7 +454,7 @@
             <label class="wcheck" style="grid-column:1 / -1"><input type="checkbox" name="Consentimento" value="Sim" required> Li e concordo com a <a href="/privacidade/" target="_blank">Política de Privacidade</a> e autorizo o contato sobre a minha solicitação.</label>
             <label class="wcheck" style="grid-column:1 / -1"><input type="checkbox" name="Novidades" value="Sim"> Quero receber novidades e conteúdos do Rasek Oliveira (opcional).</label>
             <button type="submit" class="btn btn-w full">Ver resultado e enviar</button>
-            <p style="font-size:11px;color:#5d6f80;margin-top:8px;text-align:center">Ao enviar, você concorda com a <a href="/privacidade/" style="color:#a8884b">Política de Privacidade</a>.</p>
+            <p style="font-size:11px;color:#48666A;margin-top:8px;text-align:center">Ao enviar, você concorda com a <a href="/privacidade/" style="color:#D89E1F">Política de Privacidade</a>.</p>
           </form>
         </div>
 
@@ -455,7 +463,7 @@
           <h3>Solicitação enviada!</h3>
           <p id="w-docs"></p>
           <p class="wnext">Vou analisar e retornar com os próximos passos. Se preferir, fale agora no <a href="https://wa.me/5583981697238" target="_blank">WhatsApp</a>.</p>
-          <p style="font-size:12.5px;color:#5d6f80;margin-top:14px;line-height:1.5;border-top:1px solid #e4e9ef;padding-top:12px">Esta pré-análise apenas organiza os pontos de atenção do seu caso. Ela não confirma irregularidades nem estima valores, a conclusão técnica depende da análise dos documentos. Se houver prazo processual em curso, procure orientação jurídica sem aguardar o meu retorno.</p>
+          <p style="font-size:12.5px;color:#48666A;margin-top:14px;line-height:1.5;border-top:1px solid #D0E1E2;padding-top:12px">Esta pré-análise apenas organiza os pontos de atenção do seu caso. Ela não confirma irregularidades nem estima valores, a conclusão técnica depende da análise dos documentos. Se houver prazo processual em curso, procure orientação jurídica sem aguardar o meu retorno.</p>
         </div>
       </div>
     </div>
@@ -508,15 +516,30 @@
 </section>
 
 <footer>
-  <div class="wrap">
-    <img src="assets/logo_white.png" alt="Rasek Oliveira">
-    <div class="fr">Rasek Rodrigues de Oliveira · Contador e Perito Judicial e Extrajudicial · Campina Grande / PB</div>
-    <nav style="font-size:13px">
-      <a href="../" style="color:rgba(255,255,255,.82);font-weight:500">Início</a> · <a href="../blog/" style="color:rgba(255,255,255,.82);font-weight:500">Blog</a> · <a href="#contato" style="color:rgba(255,255,255,.82);font-weight:500">Contato</a>
-    </nav>
-    <div class="fr">© 2026 · @rasekoliveira</div>
-    <div class="fr" style="font-size:11.5px;opacity:.6;line-height:1.5;max-width:560px">CRC-PB 014062/O-3 · Os dados enviados nos formulários são usados apenas para retorno do seu contato. Consulte a <a href="/privacidade/" style="color:rgba(255,255,255,.72)">Política de Privacidade</a>.</div>
+  <div class="fgrid">
+    <div>
+      <img src="assets/logo_white.png" alt="Rasek Oliveira">
+      <p class="fslogan">Perícia contábil judicial e extrajudicial e assistente técnico. Números com clareza para decisões seguras na Justiça.</p>
+      <div class="fig">@rasekoliveira</div>
+    </div>
+    <div class="fcol">
+      <h4>Navegação</h4>
+      <a href="/">Início</a>
+      <a href="/perito/">Perícia</a>
+      <a href="/blog/">Blog</a>
+      <a href="#contato">Contato</a>
+      <a href="/privacidade/">Política de Privacidade</a>
+    </div>
+    <div class="fcol">
+      <h4>Contato</h4>
+      <a href="https://wa.me/5583981697238" target="_blank" rel="noopener">WhatsApp (83) 98169-7238</a>
+      <a href="mailto:rasek@rasekoliveira.com.br">rasek@rasekoliveira.com.br</a>
+      <a href="https://instagram.com/rasekoliveira" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://youtube.com/@rasekoliveira" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.linkedin.com/in/rasekrodrigues/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
   </div>
+  <div class="fbar">Rasek Rodrigues de Oliveira · Contador e Perito Judicial e Extrajudicial · CRC-PB 014062/O-3 · Atuação em todo o Brasil<br>© 2026 Rasek Oliveira · Os dados enviados nos formulários são usados apenas para retorno do seu contato. Consulte a <a href="/privacidade/">Política de Privacidade</a>.</div>
 </footer>
 
 <a class="wa-float" href="https://wa.me/5583981697238" target="_blank" aria-label="Falar no WhatsApp">
