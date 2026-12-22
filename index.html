@@ -297,7 +297,8 @@ footer small{display:block;margin-top:10px;font-size:12px;opacity:.6}
 .bp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .bp-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px;transition:transform .2s,box-shadow .2s}
 .bp-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(15,50,84,.12)}
-.bp-tema{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-d);background:#fbf7ef;border:1px solid #efe4cd;padding:4px 10px;border-radius:12px}
+.bp-temas{display:flex;gap:6px;flex-wrap:wrap}
+.bp-tema{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-d);background:#fbf7ef;border:1px solid #efe4cd;padding:4px 10px;border-radius:12px}
 .bp-card h3{font-size:17px;color:var(--navy);line-height:1.3}
 .bp-card p{font-size:14px;color:var(--mut);flex:1}
 .bp-go{font-weight:600;color:var(--gold-d);font-size:14px}
@@ -308,23 +309,23 @@ footer small{display:block;margin-top:10px;font-size:12px;opacity:.6}
     <div class="sec-head reveal">
       <span class="ey">Do blog</span>
       <h2>Últimos artigos</h2>
-      <p>Conteúdo direto sobre reforma tributária, perícia e gestão, para você decidir melhor.</p>
+      <p>Conteúdo direto sobre reforma tributária, tributário, controladoria e finanças e perícia, para você decidir melhor.</p>
     </div>
     <div class="bp-grid">
       <a class="bp-card reveal" href="blog/cnpj-tecnico-pessoa-fisica/">
-        <span class="bp-tema">Reforma Tributária</span>
+        <div class="bp-temas"><span class="bp-tema">Reforma Tributária</span></div>
         <h3>CNPJ técnico: quem precisa, como funciona e onde você se encaixa em 2027</h3>
         <p>A inscrição que a pessoa física contribuinte de IBS e CBS vai precisar para emitir nota em 2027, sem abrir empresa.</p>
         <span class="bp-go">Ler artigo →</span>
       </a>
       <a class="bp-card reveal d1" href="blog/reforma-preco-2027/">
-        <span class="bp-tema">Reforma Tributária</span>
+        <div class="bp-temas"><span class="bp-tema">Reforma Tributária</span><span class="bp-tema">Controladoria e Finanças</span></div>
         <h3>Reforma Tributária 2027: por que o seu preço vai mudar</h3>
         <p>Como o imposto por fora e o crédito amplo mudam a sua formação de preço, e o papel da controladoria nisso.</p>
         <span class="bp-go">Ler artigo →</span>
       </a>
       <a class="bp-card reveal d2" href="blog/split-payment-2027/">
-        <span class="bp-tema">Reforma Tributária</span>
+        <div class="bp-temas"><span class="bp-tema">Reforma Tributária</span></div>
         <h3>Split payment: o imposto vai parar de passar pelo seu caixa</h3>
         <p>O recolhimento automático de IBS e CBS no pagamento, o cronograma até 2028 e o impacto no seu caixa.</p>
         <span class="bp-go">Ler artigo →</span>
