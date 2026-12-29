@@ -24,9 +24,9 @@ h1,h2,h3,h4{font-family:'Poppins',system-ui,sans-serif}
 body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.7;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}a{color:var(--gold-d);font-weight:500}
 .wrap{max-width:740px;margin:0 auto;padding:0 24px}
-.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;padding:13px 24px;border-radius:30px;transition:.2s}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;padding:13px 24px;border-radius:30px;transition:.2s;text-decoration:none}
 .btn-navy{background:var(--navy);color:#fff}.btn-navy:hover{background:var(--navy-d);transform:translateY(-2px)}
-.btn-gold{background:var(--gold);color:#fff}.btn-gold:hover{background:var(--gold-d)}
+.btn-gold{background:var(--gold);color:var(--navy-d)}.btn-gold:hover{background:var(--gold-d)}
 header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav-in{max-width:1080px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
 .nav-l{display:flex;align-items:center;gap:16px}
@@ -65,7 +65,7 @@ footer small{display:block;margin-top:8px;font-size:12px;opacity:.6}
 <header class="nav">
   <div class="nav-in">
     <div class="nav-l"><a href="/"><img src="../../assets/logo.png" alt="Rasek Oliveira"></a><a href="/blog/" class="back">← Blog</a></div>
-    <a href="/#contato" class="btn btn-navy">Falar comigo</a>
+    <a href="/#contato" class="btn btn-gold">Falar comigo</a>
   </div>
 </header>
 
