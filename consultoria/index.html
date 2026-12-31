@@ -27,7 +27,7 @@
 {"@type":"Question","name":"Você substitui a minha contabilidade?","acceptedAnswer":{"@type":"Answer","text":"Não. Trabalho junto com a sua contabilidade. A consultoria olha a estratégia tributária e a decisão; o escritório segue cuidando da rotina."}},
 {"@type":"Question","name":"Para quais regimes e empresas serve?","acceptedAnswer":{"@type":"Answer","text":"Comércio, indústria e serviços, principalmente no Lucro Real e no Lucro Presumido. Quem está no Simples e quer entender o próximo passo também pode começar pela pré-análise."}},
 {"@type":"Question","name":"Já preciso me preocupar com a reforma?","acceptedAnswer":{"@type":"Answer","text":"Sim. A transição para CBS e IBS começa em 2027 e muda emissão, créditos, preço e caixa. Quanto antes você planejar, menos susto na virada."}},
-{"@type":"Question","name":"O que é a nova classificação tributária da reforma?","acceptedAnswer":{"@type":"Answer","text":"É o enquadramento de cada produto e serviço nos códigos corretos de CBS, IBS e Imposto Seletivo (NCM, CEST e o cClassTrib). Classificar certo evita pagar imposto a mais e protege a empresa de autuação por recolher a menos."}},
+{"@type":"Question","name":"O que é a nova classificação tributária da reforma?","acceptedAnswer":{"@type":"Answer","text":"É o enquadramento de cada produto e serviço nos códigos corretos de CBS, IBS e Imposto Seletivo (NCM, CEST e o cClassTrib). Classificar certo evita pagar imposto a mais e, ao mesmo tempo, protege a empresa de autuação por recolher a menos. Reviso e organizo esse enquadramento para a sua operação."}},
 {"@type":"Question","name":"Como começa e quanto custa?","acceptedAnswer":{"@type":"Answer","text":"Começa pela pré-análise gratuita. A partir dela entendo a sua situação e envio uma proposta objetiva, conforme o escopo do trabalho."}},
 {"@type":"Question","name":"Preciso enviar documentos agora?","acceptedAnswer":{"@type":"Answer","text":"Não. A pré-análise é só para organizar os pontos de atenção. Documentos vêm depois, quando definirmos o trabalho, com sigilo."}}
 ]}
@@ -432,7 +432,7 @@
         <div class="cf">
           <label>Alíquota do IVA, CBS + IBS <span style="color:var(--muted)">· oficial 2027</span></label>
           <div class="cf-adorn"><input id="c-iva" type="number" min="0" step="0.1" value="10.5"><span class="unit">%</span></div>
-          <small>Oficial: a CBS de 2027 é 10,5% de referência (10,4% cobrada + 0,1% de IBS), fixada pela Resolução do Senado nº 61/2026. Na reforma cheia (2033) a estimativa chega perto de 26,5%. Troque o valor para simular outro cenário.</small>
+          <small>Oficial: a alíquota de referência da CBS em 2027 é 10,5%, fixada pela Resolução do Senado nº 61/2026. Em 2027 e 2028 cobra-se 10,4% (redução de 0,1 ponto do art. 127 do ADCT); o IBS de 2027 roda em teste, à parte. Por isso usamos 10,5% como estimativa da carga de IVA. Na reforma cheia (2033) a estimativa chega perto de 26,5%. Troque o valor para simular outro cenário.</small>
         </div>
         <div class="cf">
           <label>Carga tributária atual na venda <span style="color:var(--muted)">· opcional</span></label>
@@ -485,8 +485,7 @@
     var hoje=(parseFloat(el['c-hoje'].value)||0)/100;
     if(desp+marg>=1){ out.innerHTML='<h4>Ajuste os percentuais</h4><p style="color:#C7DEDF;font-size:14px;margin:8px 0 0">A soma de despesas e margem precisa ser menor que 100%.</p>'; steps.innerHTML=''; return; }
     var credito=cred?custo*iva:0;
-    var custoLiq=custo-credito;
-    var precoSemIVA=custoLiq/(1-desp-marg);
+    var precoSemIVA=custo/(1-desp-marg);
     var ivaDeb=precoSemIVA*iva;
     var precoFinal=precoSemIVA+ivaDeb;
     var ivaLiq=ivaDeb-credito;
@@ -494,7 +493,7 @@
     var html='<h4>Preço de venda sugerido (2027)</h4><div class="big">'+brl(precoFinal)+'</div>';
     html+='<div class="row"><span>Preço sem o IVA</span><b>'+brl(precoSemIVA)+'</b></div>';
     html+='<div class="row"><span>IVA por fora (CBS + IBS)</span><b>'+brl(ivaDeb)+'</b></div>';
-    html+='<div class="row"><span>Crédito na compra</span><b>'+(credito>0?'− '+brl(credito):brl(0))+'</b></div>';
+    html+='<div class="row"><span>Crédito da compra</span><b>'+(credito>0?'− '+brl(credito):brl(0))+'</b></div>';
     html+=(ivaLiq<0?'<div class="row"><span>Saldo credor de IVA</span><b>'+brl(-ivaLiq)+'</b></div>':'<div class="row"><span>IVA líquido a recolher</span><b>'+brl(ivaLiq)+'</b></div>');
     html+='<div class="row"><span>Lucro na venda</span><b>'+brl(lucro)+'</b></div>';
     if(hoje>0 && (desp+marg+hoje)<1){
@@ -504,11 +503,10 @@
     }
     out.innerHTML=html;
     var s='<b>Como a conta é feita:</b><br>';
-    s+='1) Custo líquido = custo '+(credito>0?('− crédito de IVA ('+brl(custo)+' − '+brl(credito)+') = '+brl(custoLiq)):('('+brl(custo)+', sem crédito)'))+'<br>';
-    s+='2) Preço sem IVA = custo líquido ÷ (1 − despesas − margem) = '+brl(custoLiq)+' ÷ (1 − '+pc(desp*100)+' − '+pc(marg*100)+') = '+brl(precoSemIVA)+'<br>';
-    s+='3) IVA por fora = preço sem IVA × alíquota = '+brl(precoSemIVA)+' × '+pc(iva*100)+' = '+brl(ivaDeb)+'<br>';
-    s+='4) Preço final ao cliente = preço sem IVA + IVA = '+brl(precoFinal)+'<br>';
-    s+='5) IVA líquido a recolher = IVA por fora − crédito da compra = '+brl(ivaLiq);
+    s+='1) Preço sem IVA = custo ÷ (1 − despesas − margem) = '+brl(custo)+' ÷ (1 − '+pc(desp*100)+' − '+pc(marg*100)+') = '+brl(precoSemIVA)+'<br>';
+    s+='2) IVA por fora = preço sem IVA × alíquota = '+brl(precoSemIVA)+' × '+pc(iva*100)+' = '+brl(ivaDeb)+'<br>';
+    s+='3) Preço final ao cliente = preço sem IVA + IVA = '+brl(precoFinal)+'<br>';
+    s+='4) IVA líquido a recolher = IVA por fora '+(credito>0?('− crédito da compra = '+brl(ivaDeb)+' − '+brl(credito)+' = '+brl(ivaLiq)):('= '+brl(ivaLiq)))+(credito>0?'<br><span style="opacity:.85">O crédito de IVA da compra é recuperado aqui, no imposto a recolher — ele não reduz o custo do produto.</span>':'');
     steps.innerHTML=s;
   }
   ids.forEach(function(i){ el[i].addEventListener('input',calc); el[i].addEventListener('change',calc); });
@@ -525,6 +523,7 @@
       <p>Conte um pouco sobre a sua empresa. Eu organizo os pontos de atenção e os próximos passos para uma conversa técnica, gratuita e sem compromisso.</p>
       <p style="font-size:13.5px;color:#C7DEDF;margin-top:-4px;margin-bottom:18px">&#10003; Gr&aacute;tis&nbsp;&nbsp;&middot;&nbsp;&nbsp;&#10003; ~2 minutos&nbsp;&nbsp;&middot;&nbsp;&nbsp;&#10003; Sem enviar documentos agora&nbsp;&nbsp;&middot;&nbsp;&nbsp;&#10003; Sigilo.&nbsp;&nbsp; Prefere conversar? <a href="https://wa.me/5583981697238" target="_blank" rel="noopener" style="color:#FBE3A6;font-weight:600">Chamar no WhatsApp</a></p>
       <form id="pre-form" class="pre-form">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="full"><label>Segmento da empresa</label>
           <select name="Segmento" required><option value="">Selecione&hellip;</option><option>Com&eacute;rcio / atacado</option><option>Ind&uacute;stria</option><option>Servi&ccedil;os</option><option>Outro</option></select></div>
         <div><label>Regime atual</label>
