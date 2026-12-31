@@ -35,9 +35,10 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);bac
 .back{font-size:13px;font-weight:500;color:var(--navy);border:1px solid var(--line);border-radius:20px;padding:7px 14px;white-space:nowrap}
 .back:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
 .nav .btn{padding:9px 18px;font-size:14px}
-.hero{background:linear-gradient(180deg,#fff,var(--soft));padding:56px 0 40px;border-bottom:1px solid var(--line)}
-.hero h1{font-size:38px;font-weight:800;color:var(--navy);margin:10px 0 10px;letter-spacing:-.4px}
-.hero p{color:var(--mut);font-size:16px;max-width:620px}
+.hero{background:linear-gradient(180deg,rgba(2,47,54,.84),rgba(2,31,36,.93)),url('/assets/hero-corporativo.jpg') center/cover;padding:70px 0 58px;color:#fff}
+.hero .ey{color:#F4B93C}
+.hero h1{font-size:38px;font-weight:800;color:#fff;margin:10px 0 10px;letter-spacing:-.4px}
+.hero p{color:rgba(255,255,255,.9);font-size:16px;max-width:620px}
 .filters{display:flex;gap:10px;flex-wrap:wrap;margin:34px 0 28px}
 .filters button{border:1px solid var(--line);background:#fff;color:var(--navy);border-radius:22px;padding:8px 16px;font-size:13.5px;font-weight:500;cursor:pointer;font-family:inherit;transition:.15s}
 .filters button.active,.filters button:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
@@ -53,7 +54,7 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);bac
 .post .go{margin-top:16px;font-weight:600;font-size:14px;color:var(--navy)}
 .post:hover .go{color:var(--gold-d)}
 .empty{display:none;color:var(--mut);padding:30px 0}
-section{padding:60px 0}
+section{padding:72px 0}
 .news{background:var(--navy);color:#fff;border-radius:20px;padding:40px;margin:50px 0 0;text-align:center}
 .news h2{font-size:26px;font-weight:700;margin-bottom:8px}
 .news p{color:rgba(255,255,255,.8);max-width:520px;margin:0 auto 22px;font-size:15px}
@@ -92,21 +93,21 @@ footer .fbar a{color:rgba(255,255,255,.72)}
   </div>
 </header>
 
-<section class="hero" style="padding-bottom:0">
+<section class="hero">
   <div class="wrap">
     <span class="ey">Blog</span>
     <h1>Os números que movem o seu negócio</h1>
     <p>Conteúdo sobre perícia contábil, reforma tributária, controladoria e finanças, explicado de forma simples, para você entender e decidir melhor.</p>
-    <div class="filters" id="filters">
-      <button class="active" data-f="todos">Todos</button>
-      <button data-f="Reforma Tributária">Reforma Tributária</button>
-                  <button data-f="Controladoria">Controladoria e Finanças</button>
-    </div>
   </div>
 </section>
 
 <section style="padding-top:34px">
   <div class="wrap">
+    <div class="filters" id="filters">
+      <button class="active" data-f="todos">Todos</button>
+      <button data-f="Reforma Tributária">Reforma Tributária</button>
+      <button data-f="Controladoria">Controladoria e Finanças</button>
+    </div>
     <div class="posts" id="posts">
 
       <a class="post" href="cnpj-tecnico-pessoa-fisica/" data-tema="Reforma Tributária">

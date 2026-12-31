@@ -57,13 +57,13 @@
   header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
   .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;position:relative}
   .nav .logo{height:46px}
-  .nav ul{display:flex;gap:28px;list-style:none;font-size:14px;font-weight:500;color:var(--muted)}
+  .nav ul{display:flex;gap:16px;list-style:none;font-size:13.5px;font-weight:500;color:var(--muted)}
   .nav ul a:hover{color:var(--navy)}
-  .nav .right{display:flex;align-items:center;gap:18px}
-  .nav .cta{font-size:14px}
+  .nav .right{display:flex;align-items:center;gap:12px}
+  .nav .cta{font-size:13.5px;white-space:nowrap}
   .menu-toggle{display:none;background:none;border:none;cursor:pointer;width:30px;height:24px}
   .menu-toggle span{display:block;height:2.5px;background:var(--navy);margin:5px 0;border-radius:2px;transition:.2s}
-  @media(max-width:820px){
+  @media(max-width:1024px){
     .nav ul{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;flex-direction:column;gap:0;
       border-bottom:1px solid var(--line);padding:6px 0;box-shadow:0 12px 24px rgba(0,0,0,.06)}
     .nav ul.open{display:flex}
@@ -73,19 +73,24 @@
   }
 
   /* HERO */
-  .hero{position:relative;text-align:center;padding:84px 0 70px;
-    background:radial-gradient(circle at 50% 0%, #F1F7F7 0%, #ffffff 60%)}
-  .hero h1{font-size:46px;line-height:1.12;margin:16px auto 18px;max-width:760px;letter-spacing:-.6px}
-  .hero p.lead{font-size:18px;color:var(--muted);margin:0 auto 30px;max-width:560px}
+  .hero{position:relative;text-align:center;padding:104px 0 86px;color:#fff;
+    background:linear-gradient(180deg,rgba(2,47,54,.78),rgba(2,31,36,.90)),url('/assets/hero-consultoria.jpg') center/cover no-repeat}
+  .hero .eyebrow{color:#F4B93C}
+  .hero h1{font-size:46px;line-height:1.12;margin:16px auto 18px;max-width:760px;letter-spacing:-.6px;color:#fff}
+  .hero p.lead{font-size:18px;color:rgba(255,255,255,.9);margin:0 auto 30px;max-width:560px}
   .hero .actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .hero .btn-p{background:#F4B93C;color:#022F36}
+  .hero .btn-p:hover{background:#e6ac2c}
+  .hero .btn-o{border-color:rgba(255,255,255,.6);color:#fff}
+  .hero .btn-o:hover{background:#fff;color:var(--navy)}
   .stats{display:flex;justify-content:center;gap:48px;margin-top:52px;flex-wrap:wrap}
   .stats div{text-align:center}
-  .stats b{display:block;font-size:30px;color:var(--navy);font-weight:700}
-  .stats span{font-size:13px;color:var(--muted)}
+  .stats b{display:block;font-size:30px;color:#fff;font-weight:700}
+  .stats span{font-size:13px;color:rgba(255,255,255,.82)}
   @media(max-width:820px){.hero h1{font-size:33px}.stats{gap:30px}}
 
   /* SECTIONS */
-  section{padding:64px 0}
+  section{padding:72px 0}
   .snum{color:var(--gold);font-weight:700;font-size:14px;letter-spacing:1px}
   h2{font-size:30px;line-height:1.2;margin:6px 0 14px;letter-spacing:-.3px}
   .section-lead{color:var(--muted);max-width:640px;margin-bottom:34px}
@@ -282,9 +287,6 @@
 <section id="perfil" class="alt">
   <div class="wrap">
     <div class="perfil">
-      <div class="ph">
-        <div class="artbox"><svg viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg"><style>.sc{transform-box:view-box;transform-origin:150px 108px;animation:tip 4.5s ease-in-out infinite}@keyframes tip{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}.wa-float{border:3px solid #fff}@media(max-width:600px){.wa-float{width:50px;height:50px;right:14px;bottom:14px}}</style><defs><radialGradient id="pgl" cx="50%" cy="46%" r="60%"><stop offset="0" stop-color="#045259" stop-opacity=".12"/><stop offset="1" stop-color="#045259" stop-opacity="0"/></radialGradient></defs><circle cx="150" cy="140" r="175" fill="url(#pgl)"/><g fill="none" stroke="#045259" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M150 108v126"/><path d="M116 236h68"/></g><g class="sc"><path d="M70 108h160" fill="none" stroke="#045259" stroke-width="3.4" stroke-linecap="round"/><circle cx="150" cy="104" r="7" fill="#F4B93C"/><g fill="none" stroke="#F4B93C" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M70 108l-22 44h44z"/><path d="M230 108l-22 44h44z"/></g></g></svg></div>
-      </div>
       <div>
         <span class="snum">01 / Quem sou</span>
         <h2>Rasek Oliveira</h2>
@@ -304,7 +306,13 @@
     </div>
   </div>
 </section>
-<style>.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}.pillars div{border-top:2px solid var(--gold);padding-top:10px}.pillars strong{display:block;color:var(--navy);font-size:15px;font-weight:600}.pillars span{display:block;color:var(--muted);font-size:13.5px;margin-top:3px}@media(max-width:600px){.pillars{grid-template-columns:1fr}}</style>
+<style>.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}.pillars div{border-top:2px solid var(--gold);padding-top:10px}.pillars strong{display:block;color:var(--navy);font-size:15px;font-weight:600}.pillars span{display:block;color:var(--muted);font-size:13.5px;margin-top:3px}@media(max-width:600px){.pillars{grid-template-columns:1fr}}
+#perfil{background:linear-gradient(180deg,rgba(2,47,54,.86),rgba(2,31,36,.93)),url('/assets/hero-corporativo.jpg') center/cover;color:#fff}
+#perfil .perfil{display:block;max-width:820px}
+#perfil h2{color:#fff}
+#perfil .section-lead{color:rgba(255,255,255,.92)}
+#perfil .pillars strong{color:#fff}
+#perfil .pillars span{color:rgba(255,255,255,.85)}</style>
 
 <!-- SOLUÇÕES -->
 <style>#solucoes .cards{grid-template-columns:repeat(2,1fr)}@media(max-width:820px){#solucoes .cards{grid-template-columns:1fr}}
@@ -324,13 +332,11 @@
     <div class="cards">
       <div class="cardx">
         <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.3" fill="#fff" stroke="none"/></svg></div>
-        <span class="exito">pode ser por êxito</span>
         <h3>Revisão da tributação de produtos</h3>
         <p>Enquadro cada produto e serviço no código certo (NCM, CEST, CFOP, ICMS/ST e o novo <strong>cClassTrib</strong> da reforma). Classificar certo garante pagar <strong>nem mais, nem menos</strong>: errar para cima tira dinheiro do caixa; errar para baixo expõe a empresa a autuação.</p>
       </div>
       <div class="cardx">
         <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 17l6-6 4 4 7-7"/><path d="M14 8h7v7"/></svg></div>
-        <span class="exito">pode ser por êxito</span>
         <h3>Recuperação de créditos</h3>
         <p>Levanto créditos não aproveitados e valores pagos a mais (PIS/COFINS, ICMS-ST, indébitos), com critério e sem prometer o que os documentos não sustentam. Dinheiro de volta no caixa.</p>
       </div>
