@@ -639,6 +639,7 @@
         body:JSON.stringify(data)
       }).catch(function(){});
       show(5);
+      (function(){var nm=(data['Nome']||''),ar=(data['Área']||'');var msg='Olá! Acabei de enviar uma pré-análise pelo seu site'+(nm?(' — sou '+nm):'')+(ar?(', sobre '+ar):'')+'.';var box=document.getElementById('w-docs');if(box&&!document.getElementById('wwa')){var w=document.createElement('a');w.id='wwa';w.href='https://wa.me/5583981697238?text='+encodeURIComponent(msg);w.target='_blank';w.rel='noopener';w.textContent='💬 Falar agora no WhatsApp';w.style.cssText='display:inline-block;margin-top:14px;background:#25D366;color:#fff;font-weight:700;padding:11px 20px;border-radius:9px;text-decoration:none';box.parentNode.insertBefore(w,box.nextSibling);}})();
     });
   })();
 </script>

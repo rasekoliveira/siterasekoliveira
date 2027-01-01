@@ -664,7 +664,8 @@
         body:JSON.stringify(data)
       }).catch(function(){});
       f.hidden=true;
-      document.getElementById('pre-ok').hidden=false;
+      var pok=document.getElementById('pre-ok'); pok.hidden=false;
+      (function(){var nm=data['Nome']||'';var msg='Olá! Acabei de enviar uma pré-análise de consultoria pelo seu site'+(nm?(' — sou '+nm):'')+'.';if(!document.getElementById('prewa')){var w=document.createElement('a');w.id='prewa';w.href='https://wa.me/5583981697238?text='+encodeURIComponent(msg);w.target='_blank';w.rel='noopener';w.textContent='💬 Falar agora no WhatsApp';w.style.cssText='display:inline-block;margin-top:12px;background:#25D366;color:#fff;font-weight:700;padding:11px 20px;border-radius:9px;text-decoration:none';pok.appendChild(w);}})();
     });
   })();
 </script>
