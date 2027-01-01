@@ -656,11 +656,10 @@
       new FormData(f).forEach(function(v,k){ data[k]=v; });
       data['Consentimento']='Sim';
       data['Data do aceite']=new Date().toLocaleString('pt-BR');
-      data['_subject']='Nova pré-análise de consultoria pelo site';
-      data['_template']='table';
-      fetch('https://formsubmit.co/ajax/contato@rasekoliveira.com.br',{
+      data['Origem']='Pré-análise (Consultoria)';
+      fetch('https://script.google.com/macros/s/AKfycbyMRD-cTE2vGb-rn-_thHkUF-oNRhEPttOaFh1TOU3qY-Cya37_oq4ceXLLy-A3BIbH/exec',{
         method:'POST',
-        headers:{'Content-Type':'application/json','Accept':'application/json'},
+        mode:'no-cors',
         body:JSON.stringify(data)
       }).catch(function(){});
       f.hidden=true;

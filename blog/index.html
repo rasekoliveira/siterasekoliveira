@@ -244,8 +244,7 @@ footer .fbar a{color:rgba(255,255,255,.72)}
   if(nf){nf.addEventListener('submit',function(e){e.preventDefault();
     var d={}; new FormData(nf).forEach(function(v,k){d[k]=v;});
     d['Origem']='Newsletter do blog'; d['Data do aceite']=new Date().toLocaleString('pt-BR');
-    d['_subject']='Nova inscrição, Newsletter'; d['_template']='table';
-    fetch('https://formsubmit.co/ajax/contato@rasekoliveira.com.br',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)}).catch(function(){});
+    fetch('https://script.google.com/macros/s/AKfycbyMRD-cTE2vGb-rn-_thHkUF-oNRhEPttOaFh1TOU3qY-Cya37_oq4ceXLLy-A3BIbH/exec',{method:'POST',mode:'no-cors',body:JSON.stringify(d)}).catch(function(){});
     nf.querySelector('button').style.display='none'; document.getElementById('newsok').hidden=false;
   });}
   // contato do blog
@@ -253,8 +252,7 @@ footer .fbar a{color:rgba(255,255,255,.72)}
   if(bc){bc.addEventListener('submit',function(e){e.preventDefault();
     var d={}; new FormData(bc).forEach(function(v,k){d[k]=v;});
     d['Origem']='Contato do blog'; d['Data do aceite']=new Date().toLocaleString('pt-BR');
-    d['_subject']='Nova mensagem, Blog'; d['_template']='table';
-    fetch('https://formsubmit.co/ajax/contato@rasekoliveira.com.br',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)}).catch(function(){});
+    fetch('https://script.google.com/macros/s/AKfycbyMRD-cTE2vGb-rn-_thHkUF-oNRhEPttOaFh1TOU3qY-Cya37_oq4ceXLLy-A3BIbH/exec',{method:'POST',mode:'no-cors',body:JSON.stringify(d)}).catch(function(){});
     bc.querySelector('button').style.display='none'; document.getElementById('blogcontactok').hidden=false;
   });}
 </script>

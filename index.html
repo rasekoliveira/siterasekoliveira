@@ -456,8 +456,8 @@ footer .fbar a{color:rgba(255,255,255,.72)}
   if(rf){rf.addEventListener('submit',function(e){e.preventDefault();
     var d={}; new FormData(rf).forEach(function(v,k){d[k]=v;});
     if(!d['Novidades'])d['Novidades']='Não'; d['Data do aceite']=new Date().toLocaleString('pt-BR');
-    d['_subject']='Nova solicitação, Site (principal)'; d['_template']='table';
-    fetch('https://formsubmit.co/ajax/contato@rasekoliveira.com.br',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)}).catch(function(){});
+    d['Origem']='Contato (Home)';
+    fetch('https://script.google.com/macros/s/AKfycbyMRD-cTE2vGb-rn-_thHkUF-oNRhEPttOaFh1TOU3qY-Cya37_oq4ceXLLy-A3BIbH/exec',{method:'POST',mode:'no-cors',body:JSON.stringify(d)}).catch(function(){});
     rf.querySelector('button').style.display='none'; var rok=document.getElementById('reqok'); rok.hidden=false;
     (function(){var nm=d['Nome']||'',as=d['Assunto']||'';var msg='Olá! Acabei de enviar uma solicitação pelo seu site'+(nm?(' — sou '+nm):'')+(as?(', assunto: '+as):'')+'.';if(!document.getElementById('reqwa')){var w=document.createElement('a');w.id='reqwa';w.href='https://wa.me/5583981697238?text='+encodeURIComponent(msg);w.target='_blank';w.rel='noopener';w.textContent='💬 Falar agora no WhatsApp';w.style.cssText='display:inline-block;margin-top:12px;background:#25D366;color:#fff;font-weight:700;padding:11px 20px;border-radius:9px;text-decoration:none';rok.appendChild(w);}})();
   });}

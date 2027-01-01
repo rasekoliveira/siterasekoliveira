@@ -631,11 +631,11 @@
       e.preventDefault();
       data['Nome']=form.Nome.value; data['WhatsApp']=form.WhatsApp.value; data['E-mail']=form['E-mail'].value; data['Resumo']=form.Resumo.value;
       data['Novidades']=form.Novidades.checked?'Sim':'Não'; data['Consentimento']='Sim'; data['Data do aceite']=new Date().toLocaleString('pt-BR');
-      data['_subject']='Nova pré-análise pelo site'; data['_template']='table';
+      data['Origem']='Pré-análise (Perícia)';
       document.getElementById('w-docs').textContent = docs[data['Área']] || 'Vou indicar os documentos necessários.';
-      fetch('https://formsubmit.co/ajax/contato@rasekoliveira.com.br',{
+      fetch('https://script.google.com/macros/s/AKfycbyMRD-cTE2vGb-rn-_thHkUF-oNRhEPttOaFh1TOU3qY-Cya37_oq4ceXLLy-A3BIbH/exec',{
         method:'POST',
-        headers:{'Content-Type':'application/json','Accept':'application/json'},
+        mode:'no-cors',
         body:JSON.stringify(data)
       }).catch(function(){});
       show(5);
